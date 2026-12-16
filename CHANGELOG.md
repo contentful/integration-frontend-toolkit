@@ -1,3 +1,25 @@
+# [2.0.0](https://github.com/contentful/integration-frontend-toolkit/compare/v1.7.5...v2.0.0) (2026-12-16)
+
+
+### Bug Fixes
+
+* require Node 26.13.0+ to match repository's nvmrc and CI ([d7ebaec](https://github.com/contentful/integration-frontend-toolkit/commit/d7ebaecfe06fc6bd75ae240318214fd783002c0e))
+* require Node 26.13.0+ to match repository's nvmrc and CI ([928724d](https://github.com/contentful/integration-frontend-toolkit/commit/928724d5ae9caae739660cf02ece3e0e065b4341))
+
+
+### BREAKING CHANGES
+
+* dropped support for Node versions below 26.13.0.
+Consumers installing this package on an older Node version will now
+get an npm engine warning/error.
+
+Co-Authored-By: Claude Sonnet 5 <noreply@anthropic.com>
+* dropped support for Node versions below 26.13.0.
+Consumers installing this package on an older Node version will now
+get an npm engine warning/error.
+
+Co-Authored-By: Claude Sonnet 5 <noreply@anthropic.com>
+
 ## [1.7.5](https://github.com/contentful/integration-frontend-toolkit/compare/v1.7.4...v1.7.5) (2026-09-16)
 
 
